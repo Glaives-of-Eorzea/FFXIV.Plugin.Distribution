@@ -1,9 +1,9 @@
 [
   {
-    "Author": "ChrisSMellor",
+    "Author": "Chris",
     "Name": "Glaive Tweaks",
     "InternalName": "Glaives.Plugin.Tweaks",
-    "AssemblyVersion": "7.5.8.2",
+    "AssemblyVersion": "7.5.8.3",
     "Description": "Custom QOL tweaks to help improve the experience of the game. Please use responsibly",
     "ApplicableVersion": "any",
     "Tags": [
@@ -15,11 +15,11 @@
     "CanUnloadAsync": false,
     "LoadPriority": 0,
     "Punchline": "Tweaking the game to how you want it",
-    "Changelog": "Updated for 7.5",
+    "Changelog": "Added:\n- Changelog: type /gtweaks changelog, or select Changelog at the bottom of the settings window, to see what's changed. After an update, a chat message tells you which version you're on.",
     "AcceptsFeedback": true,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": "1796568442",
+    "LastUpdate": "1796581370",
     "DownloadLinkInstall": "https://github.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/raw/main/plugins/Glaives.Plugin.Tweaks/latest.zip",
     "DownloadLinkTesting": "https://github.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/raw/main/plugins/Glaives.Plugin.Tweaks/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/raw/main/plugins/Glaives.Plugin.Tweaks/latest.zip"
@@ -45,7 +45,7 @@
     "AcceptsFeedback": true,
     "IsHide": "False",
     "IsTestingExclusive": "False",
-    "LastUpdate": "1796568442",
+    "LastUpdate": "1796581370",
     "DownloadLinkInstall": "https://github.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/raw/main/plugins/Glaives.Plugin.WondrousTailsSolver/latest.zip",
     "DownloadLinkTesting": "https://github.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/raw/main/plugins/Glaives.Plugin.WondrousTailsSolver/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Glaives-of-Eorzea/FFXIV.Plugin.Distribution/raw/main/plugins/Glaives.Plugin.WondrousTailsSolver/latest.zip"
@@ -58,7 +58,7 @@
     "Tags": [],
     "InternalName": "visland",
     "RepoUrl": "https://github.com/awgil/ffxiv_visland",
-    "DownloadCount": 947801,
+    "DownloadCount": 947872,
     "LastUpdate": 1794757512,
     "DownloadLinkInstall": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/install/latest.zip",
     "DownloadLinkUpdate": "https://puni.sh/api/plugins/download/28/visland/versions/0.0.0.153/update/latest.zip",
