@@ -1,8 +1,8 @@
 {
-  "Author": "ChrisSMellor",
+  "Author": "Chris",
   "Name": "Glaive Tweaks",
   "InternalName": "Glaives.Plugin.Tweaks",
-  "AssemblyVersion": "7.5.8.2",
+  "AssemblyVersion": "7.5.8.3",
   "Description": "Custom QOL tweaks to help improve the experience of the game. Please use responsibly",
   "ApplicableVersion": "any",
   "Tags": [
@@ -14,6 +14,6 @@
   "CanUnloadAsync": false,
   "LoadPriority": 0,
   "Punchline": "Tweaking the game to how you want it",
-  "Changelog": "Updated for 7.5",
+  "Changelog": "Added:\n- Changelog: type /gtweaks changelog, or select Changelog at the bottom of the settings window, to see what's changed. After an update, a chat message tells you which version you're on.",
   "AcceptsFeedback": true
 }
